@@ -1,0 +1,904 @@
+{
+ "read_epoch": 1796484126.24365,
+ "read": "Sat 12-05 10:22:06 EST",
+ "nodes": [
+  {
+   "node": "m05",
+   "load": 11.1,
+   "cpus": 192,
+   "basis": "126 s avg",
+   "ours": 4.7,
+   "share": 2.4,
+   "disk": {
+    "mounts": [
+     {
+      "path": "/z",
+      "total": 5906183684096,
+      "used": 2408375328768,
+      "free": 3200076894208,
+      "pct": 42.9,
+      "label": "/z (local)"
+     }
+    ],
+    "scanning": false,
+    "top_age": 1771,
+    "top": [
+     [
+      "LRLocal-V2-DSP-tmp",
+      500.0
+     ],
+     [
+      "ADE_sim_dir: LRLocal-V2.1-agent · c_CTRL_RST_GEN_V2p1_tb",
+      333.6
+     ],
+     [
+      "ADE_sim_dir: LRLocal-V2.1-agent · c_CLK_DIV16_CHAIN_tb",
+      167.0
+     ],
+     [
+      "LRLocal-V2-DSP",
+      71.3
+     ],
+     [
+      "ADE_sim_dir: LRLocal-V2.1-agent · c_DCO_Core_tb_full",
+      63.5
+     ],
+     [
+      "EMX_work",
+      50.1
+     ],
+     [
+      "ADE_sim_dir: LRLocal-V2.1-agent · c_CTRL_SubVthVref_V2p1_tb",
+      39.6
+     ],
+     [
+      "ADE_sim_dir: LRLocal-V2.1-agent · c_CLK_DIV16_TSPC_tb",
+      27.8
+     ]
+    ]
+   },
+   "pool": {
+    "budget": 180,
+    "granted": 96,
+    "measured": 4.4,
+    "age": 0,
+    "load1": 10.6,
+    "nproc": 192,
+    "claims": [
+     {
+      "agent": "rstgen-drop-sonnet",
+      "task": "rstgen_drop_so-pex-3",
+      "prio": "lead",
+      "cores": 96,
+      "want": 96,
+      "state": "granted",
+      "measured": null,
+      "ram_gb": null
+     }
+    ]
+   },
+   "mem": {
+    "total": 755.0,
+    "available": 657.9,
+    "ours": 74.7,
+    "others": 22.4,
+    "low": false
+   }
+  }
+ ],
+ "running": [
+  {
+   "kind": "sweep",
+   "title": "c_CTRL_RST_GEN_V2p1_tb · maestro_so_drop2_c · Interactive.21 · point sweep",
+   "node": "m05",
+   "lane": "agent headless :88",
+   "setting": "Spectre X, preset CX · 1 worker · CPU 1 thr",
+   "total": 48,
+   "done": 47,
+   "running_points": 0,
+   "pending": 1,
+   "percent": 97.9,
+   "left": "12 m",
+   "eta": "10:35",
+   "eta_basis": "rate of the last 13 min",
+   "rss_gb": 0.7,
+   "workers": 1,
+   "quiet_s": null,
+   "lost": 0,
+   "tests": 1,
+   "points": 48,
+   "procs": 1
+  }
+ ],
+ "stalled": [],
+ "finished": [
+  {
+   "ago": "5 m",
+   "node": "m05",
+   "name": "c_CTRL_RST_GEN_V2p1_tb · maestro_so_drop3_c · Interactive.21 · test chain_v3 · 2 points (last one shown)",
+   "result": "0 errors, 9 warnings",
+   "ok": true,
+   "took": "tran 62.5917 ks"
+  }
+ ],
+ "virtuoso": [
+  {
+   "node": "m05",
+   "lane": "agent headless :86 (t180)",
+   "batch": false,
+   "display": ":86",
+   "up": "402 h 28 m",
+   "rss_gb": 0.8
+  },
+  {
+   "node": "m05",
+   "lane": "agent headless :88",
+   "batch": false,
+   "display": ":88",
+   "up": "70 h 57 m",
+   "rss_gb": 9.5
+  },
+  {
+   "node": "m05",
+   "lane": "agent headless :87",
+   "batch": true,
+   "display": ":7774",
+   "up": "256 h 30 m",
+   "rss_gb": 0.8
+  },
+  {
+   "node": "m05",
+   "lane": "shared GUI :95",
+   "batch": false,
+   "display": ":95",
+   "up": "546 h 01 m",
+   "rss_gb": 8.8
+  },
+  {
+   "node": "m05",
+   "lane": "agent headless :87",
+   "batch": false,
+   "display": ":87",
+   "up": "284 h 13 m",
+   "rss_gb": 28.7
+  },
+  {
+   "node": "m05",
+   "lane": "agent headless :87",
+   "batch": true,
+   "display": ":1193",
+   "up": "252 h 06 m",
+   "rss_gb": 0.8
+  },
+  {
+   "node": "m05",
+   "lane": "shared GUI :95",
+   "batch": true,
+   "display": ":7023",
+   "up": "90 h 54 m",
+   "rss_gb": 0.8
+  },
+  {
+   "node": "m05",
+   "lane": "agent headless :88",
+   "batch": true,
+   "display": ":8853",
+   "up": "30 m",
+   "rss_gb": 2.9
+  },
+  {
+   "node": "m05",
+   "lane": "agent headless :88",
+   "batch": true,
+   "display": ":1055",
+   "up": "8 m",
+   "rss_gb": 2.9
+  },
+  {
+   "node": "m05",
+   "lane": "agent headless :88",
+   "batch": true,
+   "display": ":7810",
+   "up": "5 m",
+   "rss_gb": 2.6
+  },
+  {
+   "node": "m05",
+   "lane": "agent headless :87",
+   "batch": true,
+   "display": ":8093",
+   "up": "279 h 21 m",
+   "rss_gb": 0.8
+  },
+  {
+   "node": "m05",
+   "lane": "agent headless :85",
+   "batch": false,
+   "display": ":85",
+   "up": "109 h 51 m",
+   "rss_gb": 0.7
+  },
+  {
+   "node": "m05",
+   "lane": "agent headless :87",
+   "batch": true,
+   "display": ":5717",
+   "up": "278 h 44 m",
+   "rss_gb": 0.8
+  },
+  {
+   "node": "m05",
+   "lane": "agent headless :87",
+   "batch": true,
+   "display": ":3868",
+   "up": "235 h 04 m",
+   "rss_gb": 0.8
+  }
+ ],
+ "agents": {
+  "sessions": [
+   {
+    "name": "mac-skill",
+    "model": "opus 5.5",
+    "state": "idle",
+    "stale": false,
+    "task": "",
+    "steps": [],
+    "step_now": null,
+    "step_total": 0,
+    "step_done": 0,
+    "waiting_on": "",
+    "updated": 1796479691.025,
+    "source": "transcript",
+    "last_action": "Read today's case-log audit and recent watch-audit relays",
+    "last_epoch": 1796479679.934,
+    "kind": "session",
+    "children": []
+   },
+   {
+    "name": "mac-pool-manager",
+    "model": "opus 5.5",
+    "state": "idle",
+    "stale": false,
+    "task": "",
+    "steps": [],
+    "step_now": null,
+    "step_total": 0,
+    "step_done": 0,
+    "waiting_on": "",
+    "updated": 1796474222.095,
+    "source": "transcript",
+    "last_action": "PushNotification",
+    "last_epoch": 1796474214.966,
+    "kind": "session",
+    "children": []
+   },
+   {
+    "name": "mac-respin-dig",
+    "model": "opus 5.5 high",
+    "state": "idle",
+    "stale": true,
+    "task": "V2.1 core: RTL sign-off through the new DV benches, then core PD",
+    "task_name": "core-signoff-pd",
+    "steps": [
+     {
+      "n": 1,
+      "title": "DV benches (p1, p2) + image generator",
+      "status": "done",
+      "note": "p1 … p2 … img-gen reports in"
+     },
+     {
+      "n": 2,
+      "title": "W462 OTP read clock … last word",
+      "status": "done",
+      "note": "W462: item 27 committed c8fdde1, last word 126"
+     },
+     {
+      "n": 3,
+      "title": "core lint + 01-rtl record",
+      "status": "next",
+      "note": ""
+     },
+     {
+      "n": 4,
+      "title": "gate level zero delay",
+      "status": "next",
+      "note": ""
+     },
+     {
+      "n": 5,
+      "title": "core APR full run (W449)",
+      "status": "next",
+      "note": ""
+     },
+     {
+      "n": 6,
+      "title": "DRC … LVS, post-APR SDF, STA",
+      "status": "next",
+      "note": ""
+     },
+     {
+      "n": 7,
+      "title": "re-sign-offs (W455)",
+      "status": "next",
+      "note": ""
+     }
+    ],
+    "step_now": null,
+    "step_total": 7,
+    "step_done": 2,
+    "waiting_on": "",
+    "updated": 1796442055.419,
+    "source": "status",
+    "changed": 1796425721.0,
+    "active": null,
+    "gone": false,
+    "card_stale": null,
+    "last_action": "AskUserQuestion",
+    "last_epoch": 1796442055.347,
+    "kind": "session",
+    "children": []
+   },
+   {
+    "name": "mac-respin-master",
+    "model": "fable 5.2",
+    "state": "idle",
+    "stale": false,
+    "task": "",
+    "steps": [],
+    "step_now": null,
+    "step_total": 0,
+    "step_done": 0,
+    "waiting_on": "",
+    "updated": 1796439629.753,
+    "source": "transcript",
+    "last_action": "Record the item 27 commit and checks in the hub, name-scan, commit and push",
+    "last_epoch": 1796424128.461,
+    "kind": "session",
+    "children": []
+   },
+   {
+    "name": "mac-vir-worker2",
+    "model": "claude opus 5.5",
+    "state": "idle",
+    "stale": true,
+    "task": "promote round-2 reset gen + PEX x3 (Sonnet), then sign-off sims",
+    "task_name": "rstgen-counter",
+    "steps": [
+     {
+      "n": 1,
+      "title": "A promotion (Sonnet)",
+      "status": "done",
+      "note": "promotion checked by lead: 16 views equal, agent refs 0, backups 8"
+     },
+     {
+      "n": 2,
+      "title": "B PEX fs200 x3 (Sonnet)",
+      "status": "done",
+      "note": "PEX x3 xACT 0; calibre views built"
+     },
+     {
+      "n": 3,
+      "title": "check + commit + case row",
+      "status": "done",
+      "note": "c578be2 (Sonnet), 73e65b8 (lead) pushed; case row"
+     },
+     {
+      "n": 4,
+      "title": "sign-off sims (after …",
+      "status": "done",
+      "note": "S1-S5 done and accepted (S3 … with notes)"
+     },
+     {
+      "n": 5,
+      "title": "sign-off record",
+      "status": "done",
+      "note": "record rewritten (check PASS); supply-drop test running (so-pex-3)"
+     }
+    ],
+    "step_now": null,
+    "step_total": 5,
+    "step_done": 5,
+    "waiting_on": "",
+    "updated": 1796436027.328,
+    "source": "status",
+    "changed": 1796411208.0,
+    "active": 1796436004.0,
+    "gone": false,
+    "card_stale": null,
+    "last_action": "AskUserQuestion",
+    "last_epoch": 1796436027.239,
+    "kind": "session",
+    "children": []
+   },
+   {
+    "name": "mac-vir-worker1",
+    "model": "opus 5.5",
+    "state": "idle",
+    "stale": false,
+    "task": "",
+    "steps": [],
+    "step_now": null,
+    "step_total": 0,
+    "step_done": 0,
+    "waiting_on": "",
+    "updated": 1796393380.791,
+    "source": "transcript",
+    "last_action": "Add status-card names to my case rows and commit",
+    "last_epoch": 1796393375.69,
+    "kind": "session",
+    "children": []
+   },
+   {
+    "name": "mac-HFSS",
+    "model": "opus 5.5",
+    "state": "idle",
+    "stale": false,
+    "task": "",
+    "steps": [],
+    "step_now": null,
+    "step_total": 0,
+    "step_done": 0,
+    "waiting_on": "",
+    "updated": 1796327662.276,
+    "source": "transcript",
+    "last_action": "Append mac-skill's message to the compact-ready note",
+    "last_epoch": 1796327657.611,
+    "kind": "session",
+    "children": []
+   }
+  ],
+  "hidden_idle": 0
+ },
+ "waiting": {
+  "count": 4,
+  "open": 4,
+  "extras": 0,
+  "areas": {
+   "vir": 4,
+   "infra": 0
+  },
+  "closed": {
+   "vir": 10,
+   "infra": 0
+  },
+  "items": [
+   {
+    "source": "explicit",
+    "area": "vir",
+    "id": "W430",
+    "label": "items-23-24-25-review_1",
+    "kind": "decision",
+    "title": "Dig idle threads: keep · pause · close (items 16, 17, 18; items …",
+    "summary": [
+     "Threads not updated >3 days; each waits on a Yi … Default keep."
+    ],
+    "asked_by": "mac-respin-dig",
+    "session": "mac-respin-dig",
+    "since": 1796268847.0,
+    "done": null,
+    "item": "",
+    "where": {
+     "url": "https://github.com/Worshisy/LRLocal-V2.1-dig/blob/main/ONGOING.md"
+    },
+    "docs": [
+     {
+      "name": "ONGOING.md",
+      "url": "https://github.com/Worshisy/LRLocal-V2.1-dig/blob/main/ONGOING.md"
+     }
+    ],
+    "age": 215279,
+    "closed_ago": null
+   },
+   {
+    "source": "explicit",
+    "area": "vir",
+    "id": "W449",
+    "label": "items-23-24-25-review_6",
+    "kind": "decision",
+    "title": "Core constraints V2 review + core APR set-up choices (Q1-Q11)",
+    "summary": [
+     "WB W449: APR questions left (Q3, Q4, Q5, Q11, Q17); Q1, Q14 answered"
+    ],
+    "asked_by": "mac-respin-dig",
+    "session": "mac-respin-dig",
+    "since": 1796336709.0,
+    "done": null,
+    "item": "",
+    "where": {
+     "url": "https://github.com/Worshisy/LRLocal-V2.1-dig/blob/main/WHITEBOARD.md#plan-w449"
+    },
+    "docs": [
+     {
+      "name": "WHITEBOARD.md",
+      "url": "https://github.com/Worshisy/LRLocal-V2.1-dig/blob/main/WHITEBOARD.md#plan-w449"
+     }
+    ],
+    "age": 147417,
+    "closed_ago": null
+   },
+   {
+    "source": "explicit",
+    "area": "vir",
+    "id": "W455",
+    "label": "items-23-24-25-review_8",
+    "kind": "decision",
+    "title": "Core RTL sign-off and re-sign-offs: what waits (list)",
+    "summary": [
+     "Sign-off list: core DV plan review, core 01-rtl + lint, core clock record, core 02-synth review, core gate level, AON re-sign-off after item 15, STA both blocks; Yi orders · answers per row"
+    ],
+    "asked_by": "mac-respin-dig",
+    "session": "mac-respin-dig",
+    "since": 1796358504.0,
+    "done": null,
+    "item": "",
+    "where": {
+     "url": "https://github.com/Worshisy/LRLocal-V2.1-dig/blob/main/WHITEBOARD.md"
+    },
+    "docs": [
+     {
+      "name": "WHITEBOARD.md",
+      "url": "https://github.com/Worshisy/LRLocal-V2.1-dig/blob/main/WHITEBOARD.md"
+     }
+    ],
+    "age": 125622,
+    "closed_ago": null
+   },
+   {
+    "source": "explicit",
+    "area": "vir",
+    "id": "W465",
+    "label": "rstgen-counter_82",
+    "kind": "decision",
+    "title": "Drop test 1 klux: SF 60 C false reset at rail 0.38-…; accept as brown-out?",
+    "summary": [
+     "1 klux: … PASS (rail min 0.40-…), 6 hot points running. SF 60 C both points: rail 0.394 · … -> OUT re-asserts within …; at … OUT falls again at … (count kept 1023), at 0.3…"
+    ],
+    "asked_by": "mac-vir-worker2",
+    "session": "mac-vir-worker2",
+    "since": 1796436016.0,
+    "done": null,
+    "item": "",
+    "where": {
+     "url": "https://github.com/Worshisy/LRLocal-V2.1-vir/blob/main/docs/14-layout/fig/2026-12-04-rstgen-so4-drop-1k-sf60-loss.png"
+    },
+    "docs": [],
+    "age": 48110,
+    "closed_ago": null
+   },
+   {
+    "source": "explicit",
+    "area": "vir",
+    "id": "W464",
+    "label": "core-signoff-pd_2",
+    "kind": "decision",
+    "title": "Part 1 DV results: waiver for reset-in-OTP-read; blank-OTP data 0 (as V2)",
+    "summary": [
+     "1) TX1-22: a reset inside an OTP read gives 2 OTP timing violations (function right). a) waive the timing criterion for these 2 cases (Rec)",
+     "b) keep as FAIL. 2) Blank OTP sends data 0 in all symbols, same as V2. a) keep as V2 (Rec)",
+     "b) load the TX buffer's default data"
+    ],
+    "asked_by": "mac-respin-dig",
+    "session": "mac-respin-dig",
+    "since": 1796424525.0,
+    "done": 1796424668.0,
+    "item": "",
+    "where": {
+     "url": "https://github.com/Worshisy/LRLocal-V2.1-dig/blob/main/scratch/dv-build/REPORT-p1.md"
+    },
+    "docs": [
+     {
+      "name": "REPORT-p1.md",
+      "url": "https://github.com/Worshisy/LRLocal-V2.1-dig/blob/main/scratch/dv-build/REPORT-p1.md"
+     }
+    ],
+    "age": 59601,
+    "closed_ago": 59458
+   },
+   {
+    "source": "explicit",
+    "area": "vir",
+    "id": "W462",
+    "label": "items-23-24-25-review_10",
+    "kind": "decision",
+    "title": "OTP read at … fails the model's strobe check; last OTP word 126",
+    "summary": [
+     "Q2 only (Q1 = b, item 27 committed): the last OTP word is 126 because bank 1 address 0 is ORed into word 0 (the first read of a wake is always double). a) image rule max last word 126 (Rec)",
+     "b) RTL: read word 0 from bank 0 only"
+    ],
+    "asked_by": "mac-respin-dig",
+    "session": "mac-respin-dig",
+    "since": 1796422410.0,
+    "done": 1796424176.0,
+    "item": "",
+    "where": {
+     "url": "https://github.com/Worshisy/LRLocal-V2.1-dig/blob/main/scratch/img-gen/REPORT.md"
+    },
+    "docs": [
+     {
+      "name": "REPORT.md",
+      "url": "https://github.com/Worshisy/LRLocal-V2.1-dig/blob/main/scratch/img-gen/REPORT.md"
+     }
+    ],
+    "age": 61716,
+    "closed_ago": 59950
+   },
+   {
+    "source": "explicit",
+    "area": "vir",
+    "id": "W463",
+    "label": "core-signoff-pd_1",
+    "kind": "review",
+    "title": "Item 27 RTL review: OTP read strobe 4 cycles, sample 5 (…)",
+    "summary": [
+     "Review the [c] lines in otp_io_fsm_v2p1.sv (localparams, READ_S, READ_D) and sys_defs_v2p1.svh (3 defines). Single read: strobe 3-6, sample 8, done 10; double read: 3-6 and 9-12, sample 14, done 16. …"
+    ],
+    "asked_by": "mac-respin-dig",
+    "session": "mac-respin-dig",
+    "since": 1796423701.0,
+    "done": 1796423932.0,
+    "item": "",
+    "where": {
+     "url": "https://github.com/Worshisy/LRLocal-V2.1-dig/blob/main/WHITEBOARD.md"
+    },
+    "docs": [
+     {
+      "name": "WHITEBOARD.md",
+      "url": "https://github.com/Worshisy/LRLocal-V2.1-dig/blob/main/WHITEBOARD.md"
+     }
+    ],
+    "age": 60425,
+    "closed_ago": 60194
+   },
+   {
+    "source": "explicit",
+    "area": "vir",
+    "id": "W431",
+    "label": "items-23-24-25-review_2",
+    "kind": "review",
+    "title": "Item 15 overnight: review core CRC [c], benches, generator, DV doc §6, AON re-run",
+    "summary": [
+     "Core round in the tree uncommitted; … CRC cases + regression pass; AON re-APR'd and applied in Virtuoso"
+    ],
+    "asked_by": "mac-respin-dig",
+    "session": "mac-respin-dig",
+    "since": 1796285549.0,
+    "done": 1796422899.0,
+    "item": "",
+    "where": {
+     "url": "https://github.com/Worshisy/LRLocal-V2.1-dig/blob/main/SY-OvernightCheckList-ON.md"
+    },
+    "docs": [
+     {
+      "name": "SY-OvernightCheckList-ON.md",
+      "url": "https://github.com/Worshisy/LRLocal-V2.1-dig/blob/main/SY-OvernightCheckList-ON.md"
+     }
+    ],
+    "age": 198577,
+    "closed_ago": 61227
+   },
+   {
+    "source": "explicit",
+    "area": "vir",
+    "id": "W457",
+    "label": "items-23-24-25-review_9",
+    "kind": "review",
+    "title": "Core DV review for the RTL sign-off (rows, runner fixes, sign-off run)",
+    "summary": [
+     "W456: DV plan rows 1-29 state on 37c037d, 6 rows need cases (1, 6, 8, 10, 12, 27), 10 runner fixes, one sign-off script + netlist run; Q1-Q4"
+    ],
+    "asked_by": "mac-respin-dig",
+    "session": "mac-respin-dig",
+    "since": 1796359197.0,
+    "done": 1796421464.0,
+    "item": "",
+    "where": {
+     "url": "https://github.com/Worshisy/LRLocal-V2.1-dig/blob/main/WHITEBOARD.md"
+    },
+    "docs": [
+     {
+      "name": "WHITEBOARD.md",
+      "url": "https://github.com/Worshisy/LRLocal-V2.1-dig/blob/main/WHITEBOARD.md"
+     }
+    ],
+    "age": 124929,
+    "closed_ago": 62662
+   },
+   {
+    "source": "explicit",
+    "area": "vir",
+    "id": "W461",
+    "label": "rstgen-counter_81",
+    "kind": "decision",
+    "title": "Drop test: rail never reaches 0.6 · … at 100 klux; add a deeper drop?",
+    "summary": [
+     "… PASS so far (OUT max …, count 1023 held, clock gated). Real switch + C_SYS at 100 klux: PV holds VDD_PV, min 1.75-… (V_SYS 1.6) to 0.97-… (V_SYS 0.3); 0.6 · … never reached. Opti…"
+    ],
+    "asked_by": "mac-vir-worker2",
+    "session": "mac-vir-worker2",
+    "since": 1796419003.0,
+    "done": 1796419189.0,
+    "item": "",
+    "where": {
+     "url": "https://github.com/Worshisy/LRLocal-V2.1-vir/blob/main/docs/14-layout/fig/2026-12-04-rstgen-so3-drop-tt25.png"
+    },
+    "docs": [],
+    "age": 65123,
+    "closed_ago": 64937
+   },
+   {
+    "source": "explicit",
+    "area": "vir",
+    "id": "W460",
+    "label": "rstgen-counter_80",
+    "kind": "sign-off",
+    "title": "Reset gen sign-off: check-and-save + XL reference on Yi's promoted views",
+    "summary": [
+     "Yi 13:49 'u did for me': lead runs it via rstgen-w460-sonnet (backups, … XL refs, check --live); closes on its hand-back"
+    ],
+    "asked_by": "mac-vir-worker2",
+    "session": "mac-vir-worker2",
+    "since": 1796410149.0,
+    "done": 1796410449.0,
+    "item": "",
+    "where": {
+     "url": "https://github.com/Worshisy/LRLocal-V2.1-vir/blob/main/docs/14-layout/SIGNOFF-CTRL_RST_GEN_V2p1.md"
+    },
+    "docs": [
+     {
+      "name": "SIGNOFF-CTRL_RST_GEN_V2p1.md",
+      "url": "https://github.com/Worshisy/LRLocal-V2.1-vir/blob/main/docs/14-layout/SIGNOFF-CTRL_RST_GEN_V2p1.md"
+     }
+    ],
+    "age": 73977,
+    "closed_ago": 73677
+   },
+   {
+    "source": "explicit",
+    "area": "vir",
+    "id": "W456",
+    "label": "rstgen-counter_77",
+    "kind": "sign-off",
+    "title": "Sign off the reset chain CTRL_RST_GEN_V2p1 (remind when back)",
+    "summary": [
+     "Yi 23:29: remind him to sign off the reset chain when he is back; the lead drafts the record ahead from the sim data (S1-S5 done; round-2 … running, est. ~04:00)"
+    ],
+    "asked_by": "mac-vir-worker2",
+    "session": "mac-vir-worker2",
+    "since": 1796359056.0,
+    "done": 1796410149.0,
+    "item": "",
+    "where": {
+     "url": "https://github.com/Worshisy/LRLocal-V2.1-vir/blob/main/docs/14-layout/SIGNOFF-CTRL_RST_GEN_V2p1.md"
+    },
+    "docs": [
+     {
+      "name": "SIGNOFF-CTRL_RST_GEN_V2p1.md",
+      "url": "https://github.com/Worshisy/LRLocal-V2.1-vir/blob/main/docs/14-layout/SIGNOFF-CTRL_RST_GEN_V2p1.md"
+     }
+    ],
+    "age": 125070,
+    "closed_ago": 73977
+   },
+   {
+    "source": "explicit",
+    "area": "vir",
+    "id": "W459",
+    "label": "rstgen-counter_79",
+    "kind": "decision",
+    "title": "Reset gen supply-drop hold test: drop levels and duration",
+    "summary": [
+     "Yi via home-slides 13:4x: add a supply drop test, hold the non-reset, 45 pts (P93 table)",
+     "plan: post-PEX, start in the released state (counter preloaded 1023, clock gated, OUT low), drop … -> V_LOW, hold, back; pass = OUT stays low, counter holds 1023, clock stays gated",
+     "15 corner-temps x 3 drop levels",
+     "old drop_ideal bench: held to …, lost at … (3-stack)"
+    ],
+    "asked_by": "mac-vir-worker2",
+    "session": "mac-vir-worker2",
+    "since": 1796409853.0,
+    "done": 1796409969.0,
+    "item": "",
+    "where": {
+     "url": "https://github.com/Worshisy/LRLocal-V2.1-vir/blob/main/docs/14-layout/09-ctrl-rst-gen-v2p1-log.md"
+    },
+    "docs": [
+     {
+      "name": "09-ctrl-rst-gen-v2p1-log.md",
+      "url": "https://github.com/Worshisy/LRLocal-V2.1-vir/blob/main/docs/14-layout/09-ctrl-rst-gen-v2p1-log.md"
+     }
+    ],
+    "age": 74273,
+    "closed_ago": 74157
+   },
+   {
+    "source": "explicit",
+    "area": "vir",
+    "id": "W458",
+    "label": "rstgen-counter_78",
+    "kind": "sign-off",
+    "title": "Reset gen: FF 60 C … ramp releases OUT at … (W429 condition was …)",
+    "summary": [
+     "Round-2 R3 (FF 60 C, … ramp, extracted reset gen, oscillator-only noise): all 1023 counts done below …, OUT falls once at …, VDD …",
+     "on PEX the … ramp at FF 60 C releases at … (set P); the … behind W429 a was the schematic run",
+     "slower ramps release lower: the AON logic must work at ~… at FF 60 C",
+     "for Yi at the sign-off: accept as the new open condition, or look at a longer reset · VDD-qualified release"
+    ],
+    "asked_by": "mac-vir-worker2",
+    "session": "mac-vir-worker2",
+    "since": 1796376740.0,
+    "done": 1796409233.0,
+    "item": "",
+    "where": {
+     "url": "https://github.com/Worshisy/LRLocal-V2.1-vir/blob/main/scratch/rstgen-r2/STATUS.md"
+    },
+    "docs": [
+     {
+      "name": "STATUS.md",
+      "url": "https://github.com/Worshisy/LRLocal-V2.1-vir/blob/main/scratch/rstgen-r2/STATUS.md"
+     }
+    ],
+    "age": 107386,
+    "closed_ago": 74893
+   }
+  ]
+ },
+ "docs": [
+  {
+   "url": "https://github.com/Worshisy/AgentSkillsSY/blob/main/Infra/vlsipool-server/SKILL.md",
+   "repo": "AgentSkillsSY",
+   "path": "Infra/vlsipool-server/SKILL.md",
+   "edited": 1796474219,
+   "by": "Worshisy_MacMini"
+  },
+  {
+   "url": "https://github.com/Worshisy/AgentSkillsSY/blob/main/Workflow/agent-messaging/references/stage-cutting-log.md",
+   "repo": "AgentSkillsSY",
+   "path": "Workflow/agent-messaging/references/stage-cutting-log.md",
+   "edited": 1796434628,
+   "by": "Worshisy_MacMini"
+  },
+  {
+   "url": "https://github.com/Worshisy/AgentSkillsSY/blob/main/Workflow/agent-messaging/references/subagent-startup.md",
+   "repo": "AgentSkillsSY",
+   "path": "Workflow/agent-messaging/references/subagent-startup.md",
+   "edited": 1796434628,
+   "by": "Worshisy_MacMini"
+  },
+  {
+   "url": "https://github.com/Worshisy/AgentSkillsSY/blob/main/Workflow/agent-messaging/references/status-and-waiting.md",
+   "repo": "AgentSkillsSY",
+   "path": "Workflow/agent-messaging/references/status-and-waiting.md",
+   "edited": 1796426978,
+   "by": "Worshisy_MacMini"
+  },
+  {
+   "url": "https://github.com/Worshisy/LRLocal-V2.1-vir/blob/main/docs/14-layout/09-ctrl-rst-gen-v2p1-log.md",
+   "repo": "LRLocal-V2.1-vir",
+   "path": "docs/14-layout/09-ctrl-rst-gen-v2p1-log.md",
+   "edited": 1796419265,
+   "by": "mac-vir-worker2"
+  },
+  {
+   "url": "https://github.com/Worshisy/LRLocal-V2.1-vir/blob/main/docs/14-layout/SIGNOFF-CTRL_RST_GEN_V2p1.md",
+   "repo": "LRLocal-V2.1-vir",
+   "path": "docs/14-layout/SIGNOFF-CTRL_RST_GEN_V2p1.md",
+   "edited": 1796411167,
+   "by": "mac-vir-worker2"
+  },
+  {
+   "url": "https://github.com/Worshisy/LRLocal-V2.1-vir/blob/main/SIMDATA.md",
+   "repo": "LRLocal-V2.1-vir",
+   "path": "SIMDATA.md",
+   "edited": 1796377293,
+   "by": "rstgen-signoff-doc2-sonnet"
+  },
+  {
+   "url": "https://github.com/Worshisy/LRLocal-V2.1-vir/blob/main/CHANGELOG.md",
+   "repo": "LRLocal-V2.1-vir",
+   "path": "CHANGELOG.md",
+   "edited": 1796329980,
+   "by": "rstgen-promo-pex-sonnet"
+  }
+ ],
+ "site_version": "15722ce618"
+}
